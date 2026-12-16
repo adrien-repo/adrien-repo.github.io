@@ -690,6 +690,24 @@ html {
 <a href="https://pypi.org/project/precut/" target="_blank" rel="noopener"><b>PyPI</b></a>
 </p>
 <p class="link-entry">A small open-source tool for a ritual every app built on AI eventually faces: the model it relies on being switched off.</p>
+<div class="viz" style="max-width: 669px; margin: 28px auto;">
+  <div style="background: #050605; border: 1px solid #2c3431; border-radius: 10px; overflow: hidden; box-shadow: 0 10px 28px rgba(0,0,0,.18);">
+    <div style="height: 28px; background: #161a18; display: flex; align-items: center; gap: 7px; padding: 0 12px;" aria-hidden="true">
+      <span style="width: 10px; height: 10px; border-radius: 50%; background: #3a423e; display: inline-block;"></span>
+      <span style="width: 10px; height: 10px; border-radius: 50%; background: #3a423e; display: inline-block;"></span>
+      <span style="width: 10px; height: 10px; border-radius: 50%; background: #3a423e; display: inline-block;"></span>
+    </div>
+<pre style="margin: 0; padding: 14px 18px 16px; background: transparent; border: 0; color: #cfd6d2; font-size: clamp(10.5px, 2.9vw, 13.5px); line-height: 1.6; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', monospace; white-space: pre; overflow-x: auto;"><span style="color:#5fcfab">$</span> precut status
+  gpt-4.1-mini   <span style="color:#e3895b">retires in 29d</span> -&gt; gpt-6-luna
+  claude-2.1     <span style="color:#e3895b">not in catalog</span>
+
+<span style="color:#5fcfab">$</span> precut run -c successor --prompt v2.txt
+  <span style="color:#7d8782">bucket                share  pass</span>
+  length Q1               24%  <span style="color:#9fe3bf">100%</span>
+  length Q4 + tools        6%   <span style="color:#f08f7e;font-weight:700">50%</span>
+  <span style="color:#f08f7e;font-weight:700">RISKY</span>: weak bucket hidden in a 97% average</pre>
+  </div>
+</div>
 <p class="link-entry">Providers retire their models on fixed dates and suggest a successor. The trouble is that the newer model rarely behaves exactly like the old one. It may answer with a full sentence where the code expected a single number, refuse a request the old one handled, or write ten times as many words, which multiplies the bill.</p>
 <p class="link-entry">Nothing crashes, so the problem tends to surface in front of users. PreCut finds these differences beforehand, in four steps. It is a Python package (<code>pip install precut</code>) that runs on your own computer and talks to the AI providers directly, with your own keys. Pure Python, no dependencies, MIT license.</p>
 <div class="viz" style="max-width: 669px; margin: 32px auto;">
