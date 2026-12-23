@@ -191,6 +191,10 @@ html {
 @media (max-width:520px){.viz.chart .label{font-size:12.5px}.data-table{font-size:.8rem}.data-table th,.data-table td{padding:5px 5px}.data-table .opt{display:none}}
 .viz .piece{font-family:"Segoe UI Symbol","Apple Symbols","Noto Sans Symbols 2","DejaVu Sans",serif;fill:#111}
 
+.pw-note, .pw-note-none { display: none; }
+html:has(pagewatt-ui) .pw-note { display: block; }
+html:not(:has(pagewatt-ui)) .pw-note-none { display: block; }
+
 </style>
 
 <script src="https://cdn.pagewatt.com/runner.js" data-site="adrienlafeuille-com" defer></script>
@@ -272,9 +276,15 @@ html {
   <dt>LinkedIn</dt><dd><a href="http://www.linkedin.com/in/adrien-lafeuille-8b351353" target="_blank" rel="noopener">linkedin.com/in/adrien-lafeuille</a></dd>
 </dl>
 <p>You will find on this website some insights into what sparks my curiosity. Enjoy your visit!</p>
-<br><p><small>
-  Curious about the small banner at the bottom? <br><a href="https://pagewatt.com/" target="_blank" rel="noopener">PageWatt</a> is an open-source, opt-in protocol to lend your browser's power to useful AI jobs, instead of being shown tracking ads.
+<br>
+
+<p class="pw-note"><small>
+  This site uses <a href="https://pagewatt.com/" target="_blank" rel="noopener">PageWatt</a>, an open-source, opt-in protocol to lend your browser's power to useful AI jobs, instead of being shown tracking ads.
 </small></p>
+<p class="pw-note-none"><small>
+  This site uses <a href="https://pagewatt.com/" target="_blank" rel="noopener">PageWatt</a>, an open-source, opt-in protocol that lets readers lend their browser's power to useful AI jobs instead of seeing tracking ads. It runs only on computers, never on phones by default.
+</small></p>
+	
 </section>
 
 <section class="panel" id="aboutme" aria-label="About me">
